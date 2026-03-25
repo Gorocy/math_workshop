@@ -24,5 +24,6 @@ custom-panic = []
 anchor-lang = "0.32.1"
 
 
+
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

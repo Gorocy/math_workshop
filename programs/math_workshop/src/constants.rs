@@ -1,4 +1,4 @@
 use anchor_lang::prelude::*;
 
 #[constant]
-pub const SEED: &str = "anchor";
+pub const VAULT_STATE_SEED: &str = "vault_state";

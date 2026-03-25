@@ -1,6 +1,9 @@
 [workspace]
 members = [
-    "programs/*"
+    "programs/*",
+]
+exclude = [
+    "tests/math_tests",
 ]
 resolver = "2"
 
